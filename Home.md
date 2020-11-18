@@ -11,7 +11,7 @@ Where exactly is this project going? Everywhere, according to this list of goals
 + good file system support
     - virtual files representing processes, maybe windows, maybe other things
     - pipes of some sort
-    - `stdout` support: reworking proccesses
+    - `stdout` support: reworking processes
 + more drivers
     - a disk driver
     - an ethernet card driver, and who knows, a full ip stack
