@@ -23,7 +23,7 @@ Where exactly is this project going? Everywhere, according to this list of goals
 + a more complete C library
     - enough to satisfy DOOM
     - a *solid* and complete `sprintf` family of functions
-+ a general purposes ui library
++ a general purpose ui library
     - text elements
     - more customization options
 + more userspace apps
