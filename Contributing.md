@@ -56,7 +56,7 @@ Readability is considered important; try to keep the coding style uniform. Here 
 
 Example taken from [kernel/src/misc/wm/wm.c](https://github.com/29jm/SnowflakeOS/blob/022fc799b6841aa1365b28ac53832bb2f1cefc2f/kernel/src/misc/wm/wm.c#L406-L419):
 ```c
-/* Return the window object corresponding to the given id, NULL if none match.
+/* Return the window iterator corresponding to the given id, NULL if none match.
  */
 list_t* wm_get_window(uint32_t id) {
     list_t* iter;
