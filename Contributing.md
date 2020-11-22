@@ -1,8 +1,11 @@
+Contributions are much appreciated!
+
 ## Table of contents
 
 + [Reporting bugs](#reporting-bugs)
 + [Proposing features or improvements](#proposing-features-or-improvements)
 + [Contributing pull requests](#contributing-pull-requests)
++ [Coding guidelines](#coding-guidelines)
 
 ## Reporting bugs
 
