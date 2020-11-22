@@ -19,7 +19,8 @@ Note that before running anything, you've opened another tmux tab/terminal runni
 
 Once you've fixed every single error and warning, and your code looks like it should work, but doesn't for some reason, it's time to debug it. Here, you have a few options:
 
-+ `printk`, `printke` and `printf` like a crazy person: my go-to
++ building with `make clean; make qemu UBSAN=1` to catch null pointers and undefined behavior, complete with line numbers and stacktrace
++ `printk`, `printke` and `printf` like a crazy person: my go-to if ubsan reveals nothing
 + placing breakpoints with `BREAK()` and running `make bochs`: this gets to the bottom of the worst bugs, every time
 + adding a well-placed `stacktrace_print()` or `while (1);`: helpful for looking at the page tables, memory or what have you, with either qemu or bochs
 + remote gdb with qemu is broken for some reason, don't lose time there
