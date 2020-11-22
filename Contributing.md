@@ -24,6 +24,7 @@ Please do! Developers tend to develop blind spots after a while, new ideas are w
 + If you need help, ask
     + Even if you don't, the project owner will pop up after a while with unsolicited advice
 + Read the **coding guidelines** in the [next section](#coding-guidelines) of this page
++ Consult this project's wiki, there are rare cases where it may help
 + Open your PR to get feedback
     + feel free to open it early as a work-in-progress
 + It'll get merged once approved!
