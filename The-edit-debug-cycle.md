@@ -6,10 +6,8 @@ It's simple, really.
 
 Then, you open your favorite terminal, which is guake, naturally, and you do one of these things:
 
-+ `make -j qemu`, if you've edited only the kernel and/or modules folders
-+ `make clean; make -j qemu`, if you've touched the libc or ui folders
-
-The `make clean` bit is needed when editing dependencies like the libc and ui lib because touching these doesn't trigger a rebuild of the rest, which is unfortunate, and needs to be fixed.
++ `make strict`, if you want to take it slow and fix warnings one by one,
++ `make qemu`, to actually run SnowflakeOS and see how things go.
 
 Note that before running anything, you've opened another tmux tab/terminal running `tail -F serial.log`; that'll show you the realtime output of SnowflakeOS's serial, i.e. all of your prints.
 
