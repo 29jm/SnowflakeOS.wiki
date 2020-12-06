@@ -2,7 +2,9 @@ When working on SnowflakeOS, how does one go about adding new bugs to it?
 
 It's simple, really.
 
-## First, write whatever you feel might work.
+## First, write whatever you feel might work
+
+If you don't know where to begin, you may consider that the code "doesn't work" as you wish it did and skip to the next section.
 
 Then, you open your favorite terminal, which is guake, naturally, and you do one of these things:
 
@@ -22,6 +24,7 @@ Once you've fixed every single error and warning, and your code looks like it sh
 + placing breakpoints with `BREAK()` and running `make bochs`: this gets to the bottom of the worst bugs, every time
 + adding a well-placed `stacktrace_print()` or `while (1);`: helpful for looking at the page tables, memory or what have you, with either qemu or bochs
 + remote gdb with qemu is broken for some reason, don't lose time there
++ using a tool like ripgrep or your IDE to track references: where is `BREAK` called from ? `rg BREAK`.
 
 ### qemu specifics
 
