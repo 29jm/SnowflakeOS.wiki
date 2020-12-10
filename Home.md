@@ -11,7 +11,7 @@ Where exactly is this project going? Everywhere, according to this list of goals
 + good file system support
     - virtual files representing processes, maybe windows, maybe other things
     - pipes of some sort
-    - `stdout` support: reworking processes
+    - ✓ `stdout` support: reworking processes
 + more drivers
     - a disk driver
     - an ethernet card driver, and who knows, a full ip stack
@@ -22,7 +22,7 @@ Where exactly is this project going? Everywhere, according to this list of goals
     - a fixed memory pool for clipping rects
 + a more complete C library
     - enough to satisfy DOOM
-    - a *solid* and complete `sprintf` family of functions
+    - ✓ a *solid* and complete `sprintf` family of functions
 + a general purpose ui library
     - text elements
     - more customization options
@@ -31,7 +31,7 @@ Where exactly is this project going? Everywhere, according to this list of goals
     - graphical ones
         + an application launcher
         + improving the existing paint clone: saving, opening, colorpicker, brushes...
-        + making the `calc` app actually do anything
+        + ✓ making the `calc` app actually do anything
         + a more proper file manager than the existing `files` app
         + a text editor!
         + a terminal that's separate from the shell it runs
