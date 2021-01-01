@@ -21,7 +21,7 @@ Where exactly is this project going? Everywhere, according to this list of goals
     - resizing windows
     - a fixed memory pool for clipping rects
 + a more complete C library
-    - enough to satisfy DOOM
+    - ✓ enough to satisfy DOOM
     - ✓ a *solid* and complete `sprintf` family of functions
 + a general purpose ui library
     - text elements
