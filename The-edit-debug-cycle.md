@@ -11,7 +11,7 @@ Then, you open your favorite terminal, which is guake, naturally, and you do one
 + `make strict`, if you want to take it slow and fix warnings one by one,
 + `make qemu`, to actually run SnowflakeOS and see how things go.
 
-Note that before running anything, you've opened another tmux tab/terminal running `tail -F serial.log`; that'll show you the realtime output of SnowflakeOS's serial, i.e. all of your prints.
+Note that before running anything, you've opened another tmux tab/terminal running `tail -F serial.log`; that'll show you the realtime output of SnowflakeOS's serial, i.e. all of your prints. If you don't, you'll see the whole output anyway when exiting qemu.
 
 ## It doesn't work
 
